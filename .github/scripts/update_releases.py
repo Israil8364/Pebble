@@ -3,7 +3,7 @@ import re
 from datetime import datetime
 
 print("🔍 Fetching releases...")
-resp = requests.get('https://api.github.com/repos/cxinmayy/pebble/releases')
+resp = requests.get('https://api.github.com/repos/Israil8364/Pebble/releases')
 releases = resp.json()
 print(f"✅ Found {len(releases)} releases")
 
@@ -63,10 +63,10 @@ new_latest_block = (
     f"### 🔥 Latest Release: {latest_tag} ({latest_date})\n\n"
     f"**{latest_summary}**\n\n"
     f"[![Download {latest_tag}](https://img.shields.io/badge/⬇%EF%B8%8F_Download_{latest_tag}-FF6B6B?style=for-the-badge)]"
-    f"(https://github.com/cxinmayy/pebble/releases/tag/{latest_tag})\n"
+    f"(https://github.com/Israil8364/Pebble/releases/tag/{latest_tag})\n"
     f"&nbsp;\n"
     f"[![All Releases](https://img.shields.io/badge/📋_All_Releases-555555?style=for-the-badge)]"
-    f"(https://github.com/cxinmayy/pebble/releases)\n\n---\n"
+    f"(https://github.com/Israil8364/Pebble/releases)\n\n---\n"
 )
 
 pattern = r"### 🔥 Latest Release:.*?\n(?:.*\n)*?\s*---\s*\n"
@@ -158,7 +158,7 @@ for i, rel in enumerate(releases[:5]):  # Only show the 5 most recent releases
         f'    <td align="center">{version_cell}</td>\n'
         f'    <td>{body_text}</td>\n'
         f'    <td align="center"><sub>{date_str}</sub></td>\n'
-        f'    <td align="center"><a href="https://github.com/cxinmayy/pebble/releases/tag/{tag}">📖</a></td>\n'
+        f'    <td align="center"><a href="https://github.com/Israil8364/Pebble/releases/tag/{tag}">📖</a></td>\n'
         f'  </tr>'
     )
     rows.append(row)
@@ -167,7 +167,7 @@ for i, rel in enumerate(releases[:5]):  # Only show the 5 most recent releases
 footer_row = (
     '\n  <tr>'
     '\n    <td colspan="4" align="center" style="padding: 10px;">'
-    '\n      <a href="https://github.com/cxinmayy/pebble/releases">'
+    '\n      <a href="https://github.com/Israil8364/Pebble/releases">'
     '📋 View all releases on GitHub</a>'
     '\n    </td>'
     '\n  </tr>'

@@ -1,7 +1,7 @@
 <head><meta name="google-site-verification" content="rdWs0OXKQTQqiiOk9bKklzuwthn47Olp6JF33GYLuCQ" /></head>
 
 <div align="center">
-  <img src="https://github.com/cxinmayy/pebble/blob/main/banner2.png" alt="Pebble Banner" width="100%" />
+  <img src="https://github.com/Israil8364/Pebble/blob/main/banner2.png" alt="Pebble Banner" width="100%" />
 </div>
 
 <br>
@@ -21,13 +21,13 @@
 
 <br>
 
-[![Download APK](https://img.shields.io/badge/⬇%EF%B8%8F_Download_Latest_APK-FF6B6B?style=for-the-badge&logoColor=white)](https://github.com/cxinmayy/pebble/releases/latest)
+[![Download APK](https://img.shields.io/badge/⬇%EF%B8%8F_Download_Latest_APK-FF6B6B?style=for-the-badge&logoColor=white)](https://github.com/Israil8364/Pebble/releases/latest)
 &nbsp;
-[![Download with Obtainium](https://img.shields.io/badge/Obtainium-Install-purple?style=for-the-badge)](https://obtainium.imranr.dev/redirect.html?r=obtainium://add/https://github.com/cxinmayy/pebble)
+[![Download with Obtainium](https://img.shields.io/badge/Obtainium-Install-purple?style=for-the-badge)](https://obtainium.imranr.dev/redirect.html?r=obtainium://add/https://github.com/Israil8364/Pebble)
 &nbsp;
-[![Release History](https://img.shields.io/badge/📋_Release_History-00D4FF?style=for-the-badge)](https://github.com/cxinmayy/pebble/releases)
+[![Release History](https://img.shields.io/badge/📋_Release_History-00D4FF?style=for-the-badge)](https://github.com/Israil8364/Pebble/releases)
 &nbsp;
-[![Buy Me Coffee](https://img.shields.io/badge/☕_Support_Dev-FFD700?style=for-the-badge&logoColor=black)](https://buymeachai.ezee.li/cxinmayy)
+[![Buy Me Coffee](https://img.shields.io/badge/☕_Support_Dev-FFD700?style=for-the-badge&logoColor=black)](https://buymeachai.ezee.li/Israil8364)
 
 <br>
 
@@ -71,7 +71,7 @@
 2. Tap your **Profile Icon** → **Play Protect**
 3. Tap ⚙️ **Settings** (top right)
 4. Toggle **"Scan apps with Play Protect" → OFF**
-5. Install Pebble from the [Releases Page](https://github.com/cxinmayy/pebble/releases/latest)
+5. Install Pebble from the [Releases Page](https://github.com/Israil8364/Pebble/releases/latest)
 6. *(Optional)* Re-enable Play Protect after install
 
 ```
@@ -149,35 +149,35 @@ Settings → Apps → Pebble → ⋮ → Allow restricted
     <td align="center"><img src="https://img.shields.io/badge/v2.8-FF6B6B?style=flat-square" /><br><sub>🆕 Latest</sub></td>
     <td>This update introduces a powerful inline calculator and a revolutionary **Tactile Scrub Timeline** for effortless date and time selection. Perform real-time math without leaving the entry screen, and </td>
     <td align="center"><sub>May 06, 2026</sub></td>
-    <td align="center"><a href="https://github.com/cxinmayy/pebble/releases/tag/v2.8">📖</a></td>
+    <td align="center"><a href="https://github.com/Israil8364/Pebble/releases/tag/v2.8">📖</a></td>
   </tr>
   <tr bgcolor="#FAFAFA">
     <td align="center"><img src="https://img.shields.io/badge/v2.7.2-00D4FF?style=flat-square" /></td>
     <td>This update unveils a completely reimagined visual engine: the new **Liquid Mesh Gradient System**, **Thematic Chart Sync**, and a premium in-app update experience. Wallet cards now flow with vivid, l</td>
     <td align="center"><sub>May 06, 2026</sub></td>
-    <td align="center"><a href="https://github.com/cxinmayy/pebble/releases/tag/v2.7.2">📖</a></td>
+    <td align="center"><a href="https://github.com/Israil8364/Pebble/releases/tag/v2.7.2">📖</a></td>
   </tr>
   <tr bgcolor="#F5F5F5">
     <td align="center"><img src="https://img.shields.io/badge/v2.7.1-FF6B6B?style=flat-square" /></td>
     <td>This update delivers a polished visual foundation with a complete typography system and fluid, animated wallet gradients. Enjoy consistent, premium typography across every screen and personalized, liv</td>
     <td align="center"><sub>May 05, 2026</sub></td>
-    <td align="center"><a href="https://github.com/cxinmayy/pebble/releases/tag/v2.7.1">📖</a></td>
+    <td align="center"><a href="https://github.com/Israil8364/Pebble/releases/tag/v2.7.1">📖</a></td>
   </tr>
   <tr bgcolor="#FAFAFA">
     <td align="center"><img src="https://img.shields.io/badge/v2.7-00D4FF?style=flat-square" /></td>
     <td>This update introduces intelligent SMS transaction detection, seamless Google Drive cloud backups, and a completely redesigned Settings dashboard. Automate your financial tracking, secure your data wi</td>
     <td align="center"><sub>May 03, 2026</sub></td>
-    <td align="center"><a href="https://github.com/cxinmayy/pebble/releases/tag/v2.7">📖</a></td>
+    <td align="center"><a href="https://github.com/Israil8364/Pebble/releases/tag/v2.7">📖</a></td>
   </tr>
   <tr bgcolor="#F5F5F5">
     <td align="center"><img src="https://img.shields.io/badge/v2.6-4CAF50?style=flat-square" /></td>
     <td>This update introduces a powerful Reports module, proactive Budget Alerts, and smarter transaction entry tools. Filter data in real-time, export professional PDF summaries, stay ahead of monthly spend</td>
     <td align="center"><sub>Apr 25, 2026</sub></td>
-    <td align="center"><a href="https://github.com/cxinmayy/pebble/releases/tag/v2.6">📖</a></td>
+    <td align="center"><a href="https://github.com/Israil8364/Pebble/releases/tag/v2.6">📖</a></td>
   </tr>
   <tr>
     <td colspan="4" align="center" style="padding: 10px;">
-      <a href="https://github.com/cxinmayy/pebble/releases">📋 View all releases on GitHub</a>
+      <a href="https://github.com/Israil8364/Pebble/releases">📋 View all releases on GitHub</a>
     </td>
   </tr>
 </table>
@@ -250,9 +250,9 @@ Settings → Apps → Pebble → ⋮ → Allow restricted
 
 **This update introduces a powerful inline calculator and a revolutionary **Tactile Scrub Timeline** for effortless date and time selection. Perform real-time math without leaving the entry screen, and **
 
-[![Download v2.8](https://img.shields.io/badge/⬇%EF%B8%8F_Download_v2.8-FF6B6B?style=for-the-badge)](https://github.com/cxinmayy/pebble/releases/tag/v2.8)
+[![Download v2.8](https://img.shields.io/badge/⬇%EF%B8%8F_Download_v2.8-FF6B6B?style=for-the-badge)](https://github.com/Israil8364/Pebble/releases/tag/v2.8)
 &nbsp;
-[![All Releases](https://img.shields.io/badge/📋_All_Releases-555555?style=for-the-badge)](https://github.com/cxinmayy/pebble/releases)
+[![All Releases](https://img.shields.io/badge/📋_All_Releases-555555?style=for-the-badge)](https://github.com/Israil8364/Pebble/releases)
 
 ---
 ### All Releases
@@ -275,79 +275,79 @@ Settings → Apps → Pebble → ⋮ → Allow restricted
     <td align="center"><img src="https://img.shields.io/badge/v2.7.2-FF6B6B?style=flat-square" /><br><sub>🆕 Latest</sub></td>
     <td>This update unveils a completely reimagined visual engine: the new Liquid Mesh Gradient System, Thematic Chart Sync, and a premium in-app update experience. Wallet cards now flow with vivid, l</td>
     <td align="center"><sub>May 06, 2026</sub></td>
-    <td align="center"><a href="https://github.com/cxinmayy/pebble/releases/tag/v2.7.2">📖</a></td>
+    <td align="center"><a href="https://github.com/Israil8364/Pebble/releases/tag/v2.7.2">📖</a></td>
   </tr>
   <tr bgcolor="#F5F5F5">
     <td align="center"><img src="https://img.shields.io/badge/v2.7.1-FF6B6B?style=flat-square" /></td>
     <td>This update delivers a polished visual foundation with a complete typography system and fluid, animated wallet gradients.</td>
     <td align="center"><sub>May 05, 2026</sub></td>
-    <td align="center"><a href="https://github.com/cxinmayy/pebble/releases/tag/v2.7.1">📖</a></td>
+    <td align="center"><a href="https://github.com/Israil8364/Pebble/releases/tag/v2.7.1">📖</a></td>
   </tr>
   <tr bgcolor="#FAFAFA">
     <td align="center"><img src="https://img.shields.io/badge/v2.7-00D4FF?style=flat-square" /></td>
     <td>Intelligent SMS transaction detection, seamless Google Drive cloud backups, and a completely redesigned Settings dashboard.</td>
     <td align="center"><sub>May 03, 2026</sub></td>
-    <td align="center"><a href="https://github.com/cxinmayy/pebble/releases/tag/v2.7">📖</a></td>
+    <td align="center"><a href="https://github.com/Israil8364/Pebble/releases/tag/v2.7">📖</a></td>
   </tr>
   <tr bgcolor="#F5F5F5">
     <td align="center"><img src="https://img.shields.io/badge/v2.6-4CAF50?style=flat-square" /></td>
     <td>Powerful Reports module, proactive Budget Alerts, and smarter transaction entry tools with real-time filtering and PDF export.</td>
     <td align="center"><sub>Apr 25, 2026</sub></td>
-    <td align="center"><a href="https://github.com/cxinmayy/pebble/releases/tag/v2.6">📖</a></td>
+    <td align="center"><a href="https://github.com/Israil8364/Pebble/releases/tag/v2.6">📖</a></td>
   </tr>
   <tr bgcolor="#FAFAFA">
     <td align="center"><img src="https://img.shields.io/badge/v2.5-FFD700?style=flat-square" /></td>
     <td>Dedicated "Check for Updates" button in settings, directly linked to GitHub releases for transparent version control.</td>
     <td align="center"><sub>Apr 22, 2026</sub></td>
-    <td align="center"><a href="https://github.com/cxinmayy/pebble/releases/tag/v2.5">📖</a></td>
+    <td align="center"><a href="https://github.com/Israil8364/Pebble/releases/tag/v2.5">📖</a></td>
   </tr>
   <tr bgcolor="#F5F5F5">
     <td align="center"><img src="https://img.shields.io/badge/v2.4.2-9C27B0?style=flat-square" /></td>
     <td>Comprehensive multi-currency support and critical stability fixes for recurring payments.</td>
     <td align="center"><sub>Apr 22, 2026</sub></td>
-    <td align="center"><a href="https://github.com/cxinmayy/pebble/releases/tag/v2.4.2">📖</a></td>
+    <td align="center"><a href="https://github.com/Israil8364/Pebble/releases/tag/v2.4.2">📖</a></td>
   </tr>
   <tr bgcolor="#FAFAFA">
     <td align="center"><img src="https://img.shields.io/badge/v2.4.1-FF9800?style=flat-square" /></td>
     <td>Customizable icons for categories and wallets, search and loan tracking fixes, refined editing workflow.</td>
     <td align="center"><sub>Apr 21, 2026</sub></td>
-    <td align="center"><a href="https://github.com/cxinmayy/pebble/releases/tag/v2.4.1">📖</a></td>
+    <td align="center"><a href="https://github.com/Israil8364/Pebble/releases/tag/v2.4.1">📖</a></td>
   </tr>
   <tr bgcolor="#F5F5F5">
     <td align="center"><img src="https://img.shields.io/badge/v2.3-3498DB?style=flat-square" /></td>
     <td>Budget management tools, streamlined category editing, and a refined balance overview layout.</td>
     <td align="center"><sub>Apr 21, 2026</sub></td>
-    <td align="center"><a href="https://github.com/cxinmayy/pebble/releases/tag/v2.3">📖</a></td>
+    <td align="center"><a href="https://github.com/Israil8364/Pebble/releases/tag/v2.3">📖</a></td>
   </tr>
   <tr bgcolor="#FAFAFA">
     <td align="center"><img src="https://img.shields.io/badge/v2.2.1-E74C3C?style=flat-square" /></td>
     <td>Fixed graph rendering logic for accurate financial trend representation across weekly and monthly views.</td>
     <td align="center"><sub>Apr 20, 2026</sub></td>
-    <td align="center"><a href="https://github.com/cxinmayy/pebble/releases/tag/v2.2.1">📖</a></td>
+    <td align="center"><a href="https://github.com/Israil8364/Pebble/releases/tag/v2.2.1">📖</a></td>
   </tr>
   <tr bgcolor="#F5F5F5">
     <td align="center"><img src="https://img.shields.io/badge/v2.2-1ABC9C?style=flat-square" /></td>
     <td>Home screen widget support — balance overview, quick entry, and compact transaction widget.</td>
     <td align="center"><sub>Apr 20, 2026</sub></td>
-    <td align="center"><a href="https://github.com/cxinmayy/pebble/releases/tag/v2.2">📖</a></td>
+    <td align="center"><a href="https://github.com/Israil8364/Pebble/releases/tag/v2.2">📖</a></td>
   </tr>
   <tr bgcolor="#FAFAFA">
     <td align="center"><img src="https://img.shields.io/badge/v2.1-34495E?style=flat-square" /></td>
     <td>Core feature refinements, improved reliability, enhanced scheduled payments, and optional notifications.</td>
     <td align="center"><sub>Apr 19, 2026</sub></td>
-    <td align="center"><a href="https://github.com/cxinmayy/pebble/releases/tag/v2.1">📖</a></td>
+    <td align="center"><a href="https://github.com/Israil8364/Pebble/releases/tag/v2.1">📖</a></td>
   </tr>
   <tr bgcolor="#F5F5F5">
     <td align="center"><img src="https://img.shields.io/badge/v2.0-2ECC71?style=flat-square" /></td>
     <td>Complete transformation — planning tools, loan tracking, secure backups, and a fully redesigned interface.</td>
     <td align="center"><sub>Apr 18, 2026</sub></td>
-    <td align="center"><a href="https://github.com/cxinmayy/pebble/releases/tag/v2.0">📖</a></td>
+    <td align="center"><a href="https://github.com/Israil8364/Pebble/releases/tag/v2.0">📖</a></td>
   </tr>
   <tr bgcolor="#FAFAFA">
     <td align="center"><img src="https://img.shields.io/badge/v1.0-27AE60?style=flat-square" /></td>
     <td>🎉 Initial release — core expense tracking, wallet management, and category system.</td>
     <td align="center"><sub>Apr 17, 2026</sub></td>
-    <td align="center"><a href="https://github.com/cxinmayy/pebble/releases/tag/v1.0">📖</a></td>
+    <td align="center"><a href="https://github.com/Israil8364/Pebble/releases/tag/v1.0">📖</a></td>
   </tr>
 </table>
 
@@ -369,9 +369,9 @@ Settings → Apps → Pebble → ⋮ → Allow restricted
 
 <div align="center">
 
-[![Report Bug](https://img.shields.io/badge/🐛_Report_Bug-FF6B6B?style=for-the-badge)](https://github.com/cxinmayy/pebble/issues)
+[![Report Bug](https://img.shields.io/badge/🐛_Report_Bug-FF6B6B?style=for-the-badge)](https://github.com/Israil8364/Pebble/issues)
 &nbsp;
-[![Request Feature](https://img.shields.io/badge/💡_Request_Feature-4CAF50?style=for-the-badge)](https://github.com/cxinmayy/pebble/issues/new)
+[![Request Feature](https://img.shields.io/badge/💡_Request_Feature-4CAF50?style=for-the-badge)](https://github.com/Israil8364/Pebble/issues/new)
 
 </div>
 
@@ -385,7 +385,7 @@ All contributions are welcome — bug reports, feature ideas, UI feedback, or PR
 
 *Pebble is free, ad-free, and always will be. If it's helped you, consider buying me a coffee:*
 
-[![Buy Me Coffee](https://img.shields.io/badge/☕_Buy_Me_a_Coffee-FFD700?style=for-the-badge&logoColor=black)](https://buymeachai.ezee.li/cxinmayy)
+[![Buy Me Coffee](https://img.shields.io/badge/☕_Buy_Me_a_Coffee-FFD700?style=for-the-badge&logoColor=black)](https://buymeachai.ezee.li/Israil8364)
 
 Your support funds: **new features** · **bug fixes** · **documentation** · **experiments**
 
@@ -397,13 +397,13 @@ Your support funds: **new features** · **bug fixes** · **documentation** · **
 
 <div align="center">
 
-![Stars](https://img.shields.io/github/stars/cxinmayy/pebble?style=for-the-badge&color=FFD700&logo=github)
+![Stars](https://img.shields.io/github/stars/Israil8364/Pebble?style=for-the-badge&color=FFD700&logo=github)
 &nbsp;
-![Forks](https://img.shields.io/github/forks/cxinmayy/pebble?style=for-the-badge&color=00D4FF&logo=github)
+![Forks](https://img.shields.io/github/forks/Israil8364/Pebble?style=for-the-badge&color=00D4FF&logo=github)
 &nbsp;
-![Issues](https://img.shields.io/github/issues/cxinmayy/pebble?style=for-the-badge&color=FF6B6B&logo=github)
+![Issues](https://img.shields.io/github/issues/Israil8364/Pebble?style=for-the-badge&color=FF6B6B&logo=github)
 &nbsp;
-![Downloads](https://img.shields.io/github/downloads/cxinmayy/pebble/total?style=for-the-badge&color=4CAF50&logo=github)
+![Downloads](https://img.shields.io/github/downloads/Israil8364/Pebble/total?style=for-the-badge&color=4CAF50&logo=github)
 
 </div>
 
@@ -419,9 +419,11 @@ Released under the **MIT License** — see [LICENSE](LICENSE) for details.
 
 <br>
 
-**✨ Built with passion by [@cxinmayy](https://github.com/cxinmayy)**
+**✨ Built with passion by [Akhtar](https://github.com/Israil8364)**
+**📧 Contact: [mdakhtar1th@gmail.com](mailto:mdakhtar1th@gmail.com)**
 
-<img src="https://komarev.com/ghpvc/?username=cxinmayy&repo=pebble&color=FF6B6B&style=flat-square&label=profile+views" />
+
+<img src="https://komarev.com/ghpvc/?username=Israil8364&repo=pebble&color=FF6B6B&style=flat-square&label=profile+views" />
 
 <br><br>
 
